@@ -1241,6 +1241,507 @@
       font-size: 0.78rem;
       font-weight: 700;
     }
+
+    /* Responsive Nav */
+    @media (max-width: 1024px) {
+      nav {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        padding: 0.9rem 1.25rem;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+        gap: 0.9rem;
+      }
+    }
+
+    .nav-link-final {
+      color: #f472b6 !important;
+      font-weight: 700 !important;
+      background: rgba(236, 72, 153, 0.12);
+      border: 1px solid rgba(236, 72, 153, 0.35);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      transition: all 0.2s !important;
+    }
+
+    .nav-link-final:hover {
+      background: rgba(236, 72, 153, 0.25);
+      color: #fff !important;
+      box-shadow: 0 0 14px var(--accent-glow);
+    }
+
+    /* =======================================================
+       FINAL PRACTICAL UPGRADE SECTION (期末實踐升級專區)
+       ======================================================= */
+    .final-container {
+      background: linear-gradient(180deg, rgba(24, 27, 36, 0.96), rgba(15, 17, 23, 0.98));
+      border: 1px solid rgba(236, 72, 153, 0.35);
+      border-radius: var(--card-radius);
+      padding: 2.5rem;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.45), 0 0 35px rgba(236, 72, 153, 0.08);
+    }
+
+    @media (max-width: 768px) {
+      .final-container {
+        padding: 1.5rem 1.1rem;
+      }
+    }
+
+    .final-stage-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
+    .stage-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .stage-pill.done {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #34d399;
+    }
+
+    .stage-pill.new {
+      background: rgba(236, 72, 153, 0.15);
+      border: 1px solid rgba(236, 72, 153, 0.45);
+      color: #f472b6;
+    }
+
+    .final-step-pill {
+      background: linear-gradient(135deg, var(--accent), #be185d);
+      color: #fff;
+      padding: 0.28rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    /* Step 1: Onion Model */
+    .onion-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1.75rem;
+      align-items: stretch;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (max-width: 900px) {
+      .onion-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .onion-outer {
+      background: rgba(6, 182, 212, 0.06);
+      border: 1.5px dashed rgba(6, 182, 212, 0.45);
+      border-radius: 18px;
+      padding: 1.25rem;
+    }
+
+    .onion-middle {
+      background: rgba(236, 72, 153, 0.08);
+      border: 1.5px solid rgba(236, 72, 153, 0.4);
+      border-radius: 14px;
+      padding: 1.25rem;
+      margin-top: 0.9rem;
+    }
+
+    .onion-core {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(245, 158, 11, 0.06));
+      border: 1.5px solid var(--primary);
+      border-radius: 12px;
+      padding: 1.2rem;
+      margin-top: 0.9rem;
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
+    }
+
+    .onion-label {
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .onion-desc {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    .blindspot-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .blindspot-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 12px 12px 0;
+      padding: 1.2rem;
+      flex: 1;
+    }
+
+    .blindspot-card h5 {
+      color: #fcd34d;
+      font-size: 0.98rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .blindspot-card p {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    .fix-badge {
+      display: inline-block;
+      margin-top: 0.6rem;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #34d399;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    /* Step 2: Finance & BEP */
+    .finance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 860px) {
+      .finance-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .finance-panel {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .finance-panel h5 {
+      color: var(--primary);
+      font-size: 1rem;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .bep-highlight-box {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(6, 182, 212, 0.1));
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 12px;
+      padding: 1.4rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .bep-metric .val {
+      font-size: 1.7rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    .bep-metric .lbl {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .bep-sim-box {
+      background: rgba(15, 17, 23, 0.85);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.2rem 1.4rem;
+      margin-top: 1.25rem;
+    }
+
+    .bep-slider-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 0.6rem;
+    }
+
+    .bep-slider-row input[type="range"] {
+      flex: 1;
+      min-width: 200px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Step 3: Supply Chain & Risk Plan B */
+    .supply-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .supply-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .supply-card h5 {
+      color: var(--cyan);
+      font-size: 0.98rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .supply-card p {
+      font-size: 0.87rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    .risk-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .risk-card {
+      background: rgba(239, 68, 68, 0.06);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .risk-card h5 {
+      color: #fca5a5;
+      font-size: 0.96rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .risk-card p {
+      font-size: 0.86rem;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    /* Step 4: 12-Week Visual Gantt Chart */
+    .gantt-scroll {
+      overflow-x: auto;
+      margin-bottom: 1.25rem;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    .gantt-table {
+      width: 100%;
+      min-width: 780px;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    .gantt-table th, .gantt-table td {
+      border: 1px solid var(--border-color);
+      padding: 0.65rem 0.5rem;
+      text-align: center;
+    }
+
+    .gantt-table th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .gantt-table td.task-col {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      min-width: 240px;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .gantt-table td.task-col strong {
+      color: #fff;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .gantt-table td.task-col span {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      display: block;
+    }
+
+    .gantt-bar {
+      height: 18px;
+      border-radius: 999px;
+      width: 100%;
+      display: block;
+    }
+
+    .gantt-p1 { background: linear-gradient(90deg, #06b6d4, #3b82f6); }
+    .gantt-p2 { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+    .gantt-p3 { background: linear-gradient(90deg, #ec4899, #f43f5e); }
+    .gantt-p4 { background: linear-gradient(90deg, #10b981, #34d399); }
+
+    /* Step 5: PR Event & Promo */
+    .promo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 860px) {
+      .promo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .promo-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+
+    .promo-box.event {
+      border-top: 4px solid var(--accent);
+    }
+
+    .promo-box.premium {
+      border-top: 4px solid var(--primary);
+    }
+
+    .promo-box h5 {
+      font-size: 1.08rem;
+      color: #fff;
+      margin-bottom: 0.85rem;
+    }
+
+    .promo-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    /* Step 6: 30/60/90 KPI & Pivot */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.35rem;
+    }
+
+    .kpi-card .kpi-day {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    .kpi-d30 .kpi-day { background: rgba(6, 182, 212, 0.16); color: var(--cyan); }
+    .kpi-d60 .kpi-day { background: rgba(245, 158, 11, 0.16); color: var(--primary); }
+    .kpi-d90 .kpi-day { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+
+    .kpi-card h5 {
+      color: #fff;
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .kpi-stat-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      padding: 0.4rem 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    }
+
+    .kpi-stat-row strong {
+      color: #fff;
+    }
+
+    .kpi-bar-bg {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      margin-top: 0.85rem;
+      overflow: hidden;
+    }
+
+    .kpi-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .pivot-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 768px) {
+      .pivot-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pivot-card {
+      background: rgba(245, 158, 11, 0.07);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .pivot-card h5 {
+      color: #fbbf24;
+      font-size: 0.96rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .pivot-card p {
+      font-size: 0.87rem;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
   </style>
 </head>
 <body>
@@ -1258,8 +1759,11 @@
     <ul class="nav-links">
       <li><a href="#story">品牌故事</a></li>
       <li><a href="#products">聲學明星商品</a></li>
-      <li><a href="#academic">企劃學理(步驟1-6)</a></li>
-      <li><a href="#deploy">GitHub部署指引</a></li>
+      <li><a href="#academic">期中企劃(1-6)</a></li>
+      <li><a href="#final-upgrade" class="nav-link-final">🏆 期末實踐專區</a></li>
+      <li><a href="#final-step4">12週甘特圖</a></li>
+      <li><a href="#final-step6">KPI儀表板</a></li>
+      <li><a href="#deploy">GitHub部署</a></li>
       <li><button class="btn-nav-order" onclick="scrollToOrder()">線上預購登記</button></li>
     </ul>
   </nav>
@@ -1729,6 +2233,456 @@
     </div>
   </section>
 
+  <!-- Final Practical Upgrade Section (階段 4 執行與控制 + 階段 5 完整整合與發布) -->
+  <section id="final-upgrade">
+    <div class="section-header">
+      <div class="section-eyebrow" style="color:var(--accent);">Final Practical Upgrade • Stage 4 &amp; Stage 5</div>
+      <h2 class="section-title">🏆 期末實踐升級專區（執行與控制 ➔ 完整落地）</h2>
+      <p class="section-desc">
+        延續期中《喀滋嚼想 CrispyWhisper ASMR》企劃，依期末操作手冊補齊階段 4「執行與控制」與階段 5「完整整合發布」之步驟 1 至步驟 6 實戰模組。
+      </p>
+    </div>
+
+    <div class="final-container">
+      <div class="final-stage-banner">
+        <span class="stage-pill done">✅ 階段 1–3：啟動分析、目標定位、4P 草案（期中已完成保留）</span>
+        <span class="stage-pill new">🔥 階段 4–5：執行控制、預算損益、甘特圖與 KPI（期末新增落地）</span>
+      </div>
+
+      <!-- Final SOP Quick Navigation -->
+      <div class="sop-progress-bar">
+        <div class="sop-step-node active" onclick="scrollToStep('final-step1')">
+          <div class="step-num">FINAL 01</div>
+          <div class="step-label">產品三層次與盲點</div>
+        </div>
+        <div class="sop-step-node" onclick="scrollToStep('final-step2')">
+          <div class="step-num">FINAL 02</div>
+          <div class="step-label">初期預算與損益平衡</div>
+        </div>
+        <div class="sop-step-node" onclick="scrollToStep('final-step3')">
+          <div class="step-num">FINAL 03</div>
+          <div class="step-label">供應鏈與風險備案</div>
+        </div>
+        <div class="sop-step-node" onclick="scrollToStep('final-step4')">
+          <div class="step-num">FINAL 04</div>
+          <div class="step-label">12 週視覺化甘特圖</div>
+        </div>
+        <div class="sop-step-node" onclick="scrollToStep('final-step5')">
+          <div class="step-num">FINAL 05</div>
+          <div class="step-label">公關事件與促銷方案</div>
+        </div>
+        <div class="sop-step-node" onclick="scrollToStep('final-step6')">
+          <div class="step-num">FINAL 06</div>
+          <div class="step-label">30/60/90 KPI 與軸轉</div>
+        </div>
+      </div>
+
+      <!-- Final Step 1: 產品三層次洋蔥模型與盲點修補 -->
+      <div class="step-card" id="final-step1">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 1</span>
+            <h4>產品三層次洋蔥模型與期中商業盲點修補</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="onion-layout">
+            <!-- Three-Layer Onion Visual -->
+            <div class="onion-outer">
+              <div class="onion-label" style="color:var(--cyan);">
+                <span>🌐 第三層：延伸利益（Augmented Product｜超越期望的信任與儀式）</span>
+              </div>
+              <p class="onion-desc">
+                隨盒附贈「雙耳耳機除菌清潔片」＋「深夜助眠 ASMR 隱藏音軌 QR Code」；官網公開每批次 SGS 無油檢驗與分貝頻譜圖，並提供 7 天受潮/不滿意無條件退換貨與常溫超取 NT$60 便利服務。
+              </p>
+
+              <div class="onion-middle">
+                <div class="onion-label" style="color:#f472b6;">
+                  <span>📦 第二層：有形產品（Actual Product｜聲學規格與實體包裝）</span>
+                </div>
+                <p class="onion-desc">
+                  72dB 真空凍乾綜合蕈菇 (45g)、65dB 天然琥珀水晶糖 (60g)、58dB 海鹽低溫羽衣甘藍脆片 (35g)；採用可回收鋁箔充氮密封袋、專屬「脆度分貝標籤（Crunch dB Index）」與低於 88 大卡純淨配方。
+                </p>
+
+                <div class="onion-core">
+                  <div class="onion-label" style="color:var(--primary);">
+                    <span>🔥 第一層：核心利益（Core Benefit｜根本消費動機）</span>
+                  </div>
+                  <p class="onion-desc" style="color:#f8fafc;">
+                    為深夜高壓族與吃播閱聽人提供<strong>「與主播同頻共振的沉浸式聽覺療癒 × 零罪惡感大腦 SPA」</strong>，讓咀嚼成為釋放壓力的即時儀式。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Two Investor Blindspots & Fixes -->
+            <div class="blindspot-grid">
+              <div class="blindspot-card">
+                <h5>🔍 投資人視角盲點一：食品衛生安全與微型品牌信任門檻</h5>
+                <p>微型品牌缺乏大廠知名度，消費者對於「個人小量分裝、無添加防腐劑、常溫保存 180 天」的食安真實性與受潮風險容易卻步。</p>
+                <div class="fix-badge">
+                  <strong>✅ 具體修補解方：</strong>上市前完成衛福部食藥署「非登不可」食品業者登錄與產品責任險投保，並將每批次低溫凍乾溫濕度紀錄、SGS 檢驗報告及 72dB 聲學頻譜圖製成 <strong>QR Code 公開於官網與外包裝</strong>。
+                </div>
+              </div>
+
+              <div class="blindspot-card">
+                <h5>🔍 投資人視角盲點二：單袋客單價偏低（NT$130~150）導致運費阻力</h5>
+                <p>若顧客只買單袋 140 元零食卻要負擔 60 元超取運費（運費佔比高達 42%），極易在結帳頁面流失，難以支撐獲利。</p>
+                <div class="fix-badge">
+                  <strong>✅ 具體修補解方：</strong>將「<strong>深夜放鬆・聲學三重奏體驗組 NT$ 399</strong>」設為首頁主打錨定商品，並推出「兩組滿 NT$ 750 免運」與「月配聲學訂閱盒」，直接將平均客單價拉升至 NT$ 440 以上。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Step 2: 初期預算與損益平衡試算表 -->
+      <div class="step-card" id="final-step2">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 2</span>
+            <h4>定價策略、初期開辦預算與損益平衡（BEP）試算表</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="bep-highlight-box">
+            <div class="bep-metric">
+              <div class="val">NT$ 35,000</div>
+              <div class="lbl">初期開辦固定成本（符合 3~5 萬微型創業）</div>
+            </div>
+            <div class="bep-metric">
+              <div class="val">NT$ 214</div>
+              <div class="lbl">每組三重奏 (NT$399) 邊際貢獻毛利（53.6%）</div>
+            </div>
+            <div class="bep-metric">
+              <div class="val">164 組</div>
+              <div class="lbl">損益平衡點 BEP（35,000 ÷ 214 ＝ 163.6）</div>
+            </div>
+          </div>
+
+          <div class="finance-grid">
+            <div class="finance-panel">
+              <h5>💼 1. 初期開辦預算表（固定成本 NT$ 35,000）</h5>
+              <table class="smart-table" style="margin-bottom:0;">
+                <thead>
+                  <tr>
+                    <th>開辦項目</th>
+                    <th>金額 (NT$)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>食品業者登錄、SGS 基本檢驗與產品責任險</td>
+                    <td>$12,000</td>
+                  </tr>
+                  <tr>
+                    <td>首批真空凍乾／低溫烘烤代工打樣與聲學實測</td>
+                    <td>$10,000</td>
+                  </tr>
+                  <tr>
+                    <td>鋁箔充氮密封袋、分貝標籤貼紙與客製出貨箱</td>
+                    <td>$7,500</td>
+                  </tr>
+                  <tr>
+                    <td>雙耳麥克風調校租借與 KOC 公關樣品寄送</td>
+                    <td>$4,000</td>
+                  </tr>
+                  <tr>
+                    <td>GitHub Pages 官網（$0）＋ 網域/表單雜支預備金</td>
+                    <td>$1,500</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="finance-panel">
+              <h5>🧮 2. 單組成本結構與定價心理（3 入組 NT$ 399）</h5>
+              <table class="smart-table" style="margin-bottom:0.85rem;">
+                <thead>
+                  <tr>
+                    <th>變動成本項目（每組）</th>
+                    <th>金額 (NT$)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>原料與代工製作（蕈菇 45g + 琥珀糖 60g + 甘藍 35g）</td>
+                    <td>$135</td>
+                  </tr>
+                  <tr>
+                    <td>包材與體驗贈品（鋁箔袋、貼紙、清潔片、音軌卡）</td>
+                    <td>$35</td>
+                  </tr>
+                  <tr>
+                    <td>賣貨便／好賣+ 金流手續費與緩衝出貨耗材</td>
+                    <td>$15</td>
+                  </tr>
+                  <tr>
+                    <td style="color:var(--primary); font-weight:800;">變動成本合計 ／ 單組淨毛利</td>
+                    <td style="color:var(--primary); font-weight:800;">$185 ／ $214</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p style="font-size:0.85rem; color:#cbd5e1;">
+                <strong>定價心理策略：</strong>採「價值導向定價 ＋ 組合錨定效應」，單袋售價 $130~$150（原總價 $420）襯托三重奏 $399 的高 CP 值，引導 70% 以上顧客直接購買組合包。
+              </p>
+            </div>
+          </div>
+
+          <h5 style="color:#fff; font-size:0.98rem; margin-bottom:0.65rem;">📈 3. 上市前 3 個月營收與現金流預估表（第 3 個月底正式獲利）</h5>
+          <table class="smart-table">
+            <thead>
+              <tr>
+                <th>營運月份</th>
+                <th>預估銷量（三重奏組）</th>
+                <th>單月營收 (NT$)</th>
+                <th>單月毛利貢獻 (NT$)</th>
+                <th>累計回收進度（對比固定成本 $35,000）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dim-col">第 1 個月（驗證期）</td>
+                <td>40 組</td>
+                <td>$15,960</td>
+                <td>$8,560</td>
+                <td style="color:#9ca3af;">累計 40 組（尚餘 -$26,440）</td>
+              </tr>
+              <tr>
+                <td class="dim-col">第 2 個月（成長期）</td>
+                <td>60 組</td>
+                <td>$23,940</td>
+                <td>$12,840</td>
+                <td style="color:#fbbf24;">累計 100 組（尚餘 -$13,600）</td>
+              </tr>
+              <tr>
+                <td class="dim-col">第 3 個月（獲利期）</td>
+                <td>75 組</td>
+                <td>$29,925</td>
+                <td>$16,050</td>
+                <td style="color:#34d399; font-weight:800;">✅ 累計 175 組（跨過 164 組 BEP，淨賺 +$2,450）</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Interactive BEP Simulator -->
+          <div class="bep-sim-box">
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+              <strong style="color:var(--cyan); font-size:0.95rem;">🎛️ 互動式損益平衡模擬器（拖曳調整累計銷售組數）</strong>
+              <span id="bepSimStatus" style="font-size:0.88rem; font-weight:700; color:#34d399;">累計 175 組 ➔ 淨利 +NT$ 2,450</span>
+            </div>
+            <div class="bep-slider-row">
+              <input type="range" id="bepSlider" min="0" max="300" value="175" oninput="updateBepSim(this.value)">
+              <span id="bepSimDetail" style="font-size:0.84rem; color:#cbd5e1;">總營收：NT$ 69,825 ｜ 毛利貢獻：NT$ 37,450</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Step 3: 資源供應鏈與風險應變備案 -->
+      <div class="step-card" id="final-step3">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 3</span>
+            <h4>資源供應鏈盤點與上市風險控管備案（Plan B）</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="supply-grid">
+            <div class="supply-card">
+              <h5>🍄 原料與製造端（零庫存接單制）</h5>
+              <p>與彰化／台中產銷履歷蕈菇合作社、台灣有機羽衣甘藍契作農場及合法真空凍乾代工廠合作，實行「<strong>週三截單、週四加工分裝、週五常溫出貨</strong>」模式，徹底消除庫存壓力。</p>
+            </div>
+            <div class="supply-card">
+              <h5>🚚 金流與物流端（免月租超取串接）</h5>
+              <p>前期採用 <strong>7-ELEVEN 賣貨便 ／ 全家好賣+</strong>（免平台月租費、常溫超取 NT$38~60、支援取貨付款），大幅降低深夜消費者首次下單的心理防線。</p>
+            </div>
+            <div class="supply-card">
+              <h5>⚖️ 法規與合規控管（零風險底線）</h5>
+              <p>上市前完成食藥署「非登不可」登錄與產品責任險；外袋完整標示成分、淨重、過敏原、營養標示與有效日期，全站嚴禁宣稱醫療或助眠療效。</p>
+            </div>
+          </div>
+
+          <h5 style="color:#fff; font-size:0.98rem; margin-bottom:0.85rem;">🛡️ 上市後三大營運風險與緊急應變備案（Plan B）</h5>
+          <div class="risk-list">
+            <div class="risk-card">
+              <h5>⚠️ 風險一：社群爆單缺貨或凍乾排程延遲</h5>
+              <p><strong>應變備案 (Plan B)：</strong>官網採「每週限量 50 組批次預購」控管產能；預先簽約第二家備援低溫烘乾廠，若單週超量 120% 立即啟動分批出貨通知並加贈下單免運券。</p>
+            </div>
+            <div class="risk-card">
+              <h5>⚠️ 風險二：運送受潮導致脆度分貝下降客訴</h5>
+              <p><strong>應變備案 (Plan B)：</strong>每袋升級充氮密封與食品級乾燥劑；若顧客反映不夠脆，啟動「<strong>7 天不滿意無條件退費或 24 小時內免費補寄</strong>」，由創辦人親自致電關懷。</p>
+            </div>
+            <div class="risk-card">
+              <h5>⚠️ 風險三：大型競品低價模仿「吃播零食」</h5>
+              <p><strong>應變備案 (Plan B)：</strong>絕不陷入價格戰！將戰場鎖定在「<strong>72dB 實測頻譜標籤</strong>」、「<strong>無油低卡配方</strong>」與「<strong>雙耳助眠隱藏音軌</strong>」，強化聲學品牌護城河。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Step 4: 12 週視覺化執行甘特圖 -->
+      <div class="step-card" id="final-step4">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 4</span>
+            <h4>專案落地 12 週（3 個月）視覺化執行甘特圖（Gantt Chart）</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="gantt-scroll">
+            <table class="gantt-table">
+              <thead>
+                <tr>
+                  <th style="text-align:left; padding-left:1rem;">執行階段與核心任務 / 查核點</th>
+                  <th>W1</th><th>W2</th><th>W3</th>
+                  <th>W4</th><th>W5</th><th>W6</th>
+                  <th>W7</th><th>W8</th><th>W9</th>
+                  <th>W10</th><th>W11</th><th>W12</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="task-col">
+                    <strong>階段一：籌備打樣與合規期</strong>
+                    <span>完成 3 款定版樣品、分貝實測、SGS 登錄與官網上線（查核點：合規文件齊備）</span>
+                  </td>
+                  <td><span class="gantt-bar gantt-p1"></span></td>
+                  <td><span class="gantt-bar gantt-p1"></span></td>
+                  <td><span class="gantt-bar gantt-p1"></span></td>
+                  <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                </tr>
+                <tr>
+                  <td class="task-col">
+                    <strong>階段二：種子用戶冷啟動期</strong>
+                    <span>招募 20 位 ASMR 重度用戶試吃、拍 10 支雙耳卡滋短影音（查核點：回收 20 份回饋）</span>
+                  </td>
+                  <td></td><td></td><td></td>
+                  <td><span class="gantt-bar gantt-p2"></span></td>
+                  <td><span class="gantt-bar gantt-p2"></span></td>
+                  <td><span class="gantt-bar gantt-p2"></span></td>
+                  <td></td><td></td><td></td><td></td><td></td><td></td>
+                </tr>
+                <tr>
+                  <td class="task-col">
+                    <strong>階段三：正式上市與話題爆發</strong>
+                    <span>開賣 NT$399 三重奏、啟動 #15秒爆音挑戰、4 位 KOC 互惠開箱（查核點：月銷 60 組）</span>
+                  </td>
+                  <td></td><td></td><td></td><td></td><td></td><td></td>
+                  <td><span class="gantt-bar gantt-p3"></span></td>
+                  <td><span class="gantt-bar gantt-p3"></span></td>
+                  <td><span class="gantt-bar gantt-p3"></span></td>
+                  <td></td><td></td><td></td>
+                </tr>
+                <tr>
+                  <td class="task-col">
+                    <strong>階段四：數據復盤與擴張迭代</strong>
+                    <span>統計回購率、推第 4 款季節新品與月配訂閱（查核點：累計突破 164 組損益平衡）</span>
+                  </td>
+                  <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                  <td><span class="gantt-bar gantt-p4"></span></td>
+                  <td><span class="gantt-bar gantt-p4"></span></td>
+                  <td><span class="gantt-bar gantt-p4"></span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:0.85rem; color:var(--text-muted);">
+            ※ 每週五固定為「出貨日」，每週日晚間為「數據復盤日」，確保 12 週落地節奏精準不延宕。
+          </p>
+        </div>
+      </div>
+
+      <!-- Final Step 5: 公關事件行銷與促銷方案 -->
+      <div class="step-card" id="final-step5">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 5</span>
+            <h4>公關事件行銷（CH07）與心理溢價促銷方案（CH08）</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="promo-grid">
+            <div class="promo-box event">
+              <h5>🎙️ 低預算事件行銷：《深夜 11 點・15 秒喀滋爆音盲測大賞》</h5>
+              <ul>
+                <li><strong>• 核心反差場景：</strong>打破「吃零食聲音越吵越尷尬」的常規，號召網友在深夜 11 點關燈戴耳機，只錄下 15 秒咬下產品的純聲音（不露臉），比拼誰的收音最清脆！</li>
+                <li><strong>• 社交貨幣傳播鏈：</strong>Z 世代熱衷低門檻不露臉挑戰，上傳 IG Reels / Threads 標記 <code>#喀滋嚼想15秒爆音挑戰</code>，每週票選「最療癒顱內高潮音」免費贈三重奏一組。</li>
+                <li><strong>• 預算控制與導流：</strong>總行銷預算壓在 <strong>NT$ 1,500 以內</strong>（全數以自家產品贈品支應），每支貼文皆引導點擊 GitHub 官網預購表單。</li>
+              </ul>
+            </div>
+
+            <div class="promo-box premium">
+              <h5>🎁 拒絕殺價的心理溢價方案：《期末／加班夜・顱內放鬆補給箱》</h5>
+              <ul>
+                <li><strong>• 情感名目包裝：</strong>以「顱內放鬆補給箱」取代冰冷的「全館 8 折」，避免破壞品牌高端聲學療癒定位。</li>
+                <li><strong>• 贈品溢價機制：</strong>維持三重奏 <strong>NT$ 399</strong> 原特惠價不降價，限時加贈「雙耳耳機除菌清潔片 ×2 ＋ 深夜助眠音軌 QR 小卡 ＋ 手繪聲學分貝貼紙」（贈品成本僅 $18，顧客感知價值超過 $180）。</li>
+                <li><strong>• 促銷保本檢核：</strong>加贈後每組變動成本微增至 $203，單組淨毛利仍維持 <strong>NT$ 196（毛利率 49.1%）</strong>，確保賣越多賺越多、絕不流血虧本衝量。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Step 6: 30/60/90 天量化 KPI 儀表板與軸轉機制 -->
+      <div class="step-card" id="final-step6">
+        <div class="step-card-header">
+          <div class="step-card-header-left">
+            <span class="final-step-pill">期末步驟 6</span>
+            <h4>30 / 60 / 90 天量化 KPI 績效儀表板與軸轉（Pivot）控制機制</h4>
+          </div>
+        </div>
+        <div class="step-card-body">
+          <div class="kpi-grid">
+            <div class="kpi-card kpi-d30">
+              <span class="kpi-day">DAY 30 • 市場驗證期</span>
+              <h5>首月冷啟動量化指標</h5>
+              <div class="kpi-stat-row"><span>官網不重複訪客</span><strong>300 人</strong></div>
+              <div class="kpi-stat-row"><span>預購表單轉化率</span><strong>≥ 10%</strong></div>
+              <div class="kpi-stat-row"><span>實際成交組數</span><strong>40 組</strong></div>
+              <div class="kpi-stat-row"><span>聲學脆度滿意度</span><strong>≥ 4.7 / 5.0</strong></div>
+              <div class="kpi-bar-bg"><div class="kpi-bar-fill" style="width:33%; background:var(--cyan);"></div></div>
+            </div>
+
+            <div class="kpi-card kpi-d60">
+              <span class="kpi-day">DAY 60 • 社群成長期</span>
+              <h5>雙月口碑擴散指標</h5>
+              <div class="kpi-stat-row"><span>累計官網訪客</span><strong>850 人</strong></div>
+              <div class="kpi-stat-row"><span>#15秒爆音挑戰 UGC</span><strong>25 則以上</strong></div>
+              <div class="kpi-stat-row"><span>累計成交組數</span><strong>100 組</strong></div>
+              <div class="kpi-stat-row"><span>首購客回購率</span><strong>≥ 25%</strong></div>
+              <div class="kpi-bar-bg"><div class="kpi-bar-fill" style="width:66%; background:var(--primary);"></div></div>
+            </div>
+
+            <div class="kpi-card kpi-d90">
+              <span class="kpi-day">DAY 90 • 損益獲利期</span>
+              <h5>季末獲利達標指標</h5>
+              <div class="kpi-stat-row"><span>累計成交組數</span><strong>175 組（過 BEP）</strong></div>
+              <div class="kpi-stat-row"><span>LINE 高黏著會員</span><strong>60 位以上</strong></div>
+              <div class="kpi-stat-row"><span>平均客單價 (AOV)</span><strong>NT$ 440</strong></div>
+              <div class="kpi-stat-row"><span>累計淨利狀態</span><strong>正式轉正獲利</strong></div>
+              <div class="kpi-bar-bg"><div class="kpi-bar-fill" style="width:100%; background:#10b981;"></div></div>
+            </div>
+          </div>
+
+          <div class="pivot-grid">
+            <div class="pivot-card">
+              <h5>🚨 軸轉預警紅線一：流量達標但轉化偏低</h5>
+              <p><strong>觸發條件：</strong>上線 30 天官網訪客達 300 人，但預購轉化率 <strong>低於 3%</strong>。<br>
+              <strong>立即軸轉決策：</strong>檢討首頁定價與信任門檻，將 SGS 檢驗報告 QR Code 與 KOC 真實雙耳開箱影片置頂於商品卡上方，並推出「單包 NT$139 免運試吃體驗券」。</p>
+            </div>
+            <div class="pivot-card">
+              <h5>🚨 軸轉預警紅線二：首購滿意但回購不足</h5>
+              <p><strong>觸發條件：</strong>首購滿意度 ≥ 4.5 分，但 60 天累計回購率 <strong>低於 15%</strong>。<br>
+              <strong>立即軸轉決策：</strong>調整份量與口味節奏，將組合改版為「2 週輕量訂閱制」，每期輪替新聲學口味（如凍乾草莓脆片），並於第 21 天透過 LINE 推播回購提醒。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Pre-Order Intent Registration Form -->
   <section class="order-section" id="order-section">
     <div class="section-header">
@@ -2005,6 +2959,30 @@
       if (el) {
         el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
+    }
+
+    // Interactive Break-Even Point (BEP) Simulator
+    function updateBepSim(unitsVal) {
+      const units = parseInt(unitsVal, 10) || 0;
+      const price = 399;
+      const margin = 214;
+      const fixedCost = 35000;
+      const revenue = units * price;
+      const totalMargin = units * margin;
+      const netProfit = totalMargin - fixedCost;
+
+      const statusEl = document.getElementById('bepSimStatus');
+      const detailEl = document.getElementById('bepSimDetail');
+      if (!statusEl || !detailEl) return;
+
+      if (netProfit >= 0) {
+        statusEl.style.color = '#34d399';
+        statusEl.textContent = `累計 ${units} 組 ➔ 已跨過 BEP！淨利 +NT$ ${netProfit.toLocaleString()}`;
+      } else {
+        statusEl.style.color = '#fbbf24';
+        statusEl.textContent = `累計 ${units} 組 ➔ 距離回本尚差 NT$ ${Math.abs(netProfit).toLocaleString()}`;
+      }
+      detailEl.textContent = `總營收：NT$ ${revenue.toLocaleString()} ｜ 毛利貢獻：NT$ ${totalMargin.toLocaleString()}`;
     }
 
     // Quick select from product cards
